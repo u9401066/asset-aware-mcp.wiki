@@ -1,5 +1,7 @@
 # VS Code Extension And MCP Setup
 
+![VS Code extension and MCP setup](assets/vsix-mcp-setup.jpg)
+
 ## Extension 責任
 
 VS Code extension 位於 `vscode-extension/src`。它負責讓使用者不用手動組 MCP config，也能從 VS Code、Copilot、Cline、Codex 啟動同一個 Asset-Aware MCP server。

@@ -1,5 +1,7 @@
 # Background Jobs
 
+![Background job runtime](assets/background-jobs.jpg)
+
 ## 為什麼需要 jobs
 
 PDF parsing、Marker、OCR、LightRAG indexing 和 conversion 都可能超過 MCP client 的 request budget。Asset-Aware MCP 會把長任務放入 background job，讓 stdio client 仍能查詢狀態或取消任務。

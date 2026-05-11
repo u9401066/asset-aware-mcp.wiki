@@ -1,5 +1,7 @@
 # Architecture
 
+![Asset-Aware MCP architecture](assets/overview-architecture.jpg)
+
 ## 分層結構
 
 Asset-Aware MCP 以 DDD 方向維持邊界：

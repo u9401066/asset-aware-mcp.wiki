@@ -1,5 +1,7 @@
 # Asset-Aware MCP Wiki
 
+![Asset-Aware MCP architecture overview](assets/overview-architecture.jpg)
+
 Asset-Aware MCP 是一個 citation-ready 文件處理與知識工作流 MCP Server。它的核心目標是把 PDF、DOCX、DFM、表格、圖片、OCR、LightRAG 知識圖譜與 VS Code extension 串在一起，同時保留可追溯的來源身份、locator、hash 與 context。
 
 目前版本真相：

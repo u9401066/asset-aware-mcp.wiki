@@ -1,5 +1,7 @@
 # MCP Tools
 
+![MCP endpoint distribution](assets/mcp-endpoint-map.jpg)
+
 工具數量由 `./scripts/count_tools.sh` 產生：59 tools in 7 modules。下列為目前公開 MCP tool surface，來源為 `src/presentation/tools/**`。
 
 ## `document_tools.py` - 18 tools

@@ -1,5 +1,7 @@
 # Knowledge Graph
 
+![Knowledge graph workflow](assets/knowledge-graph-workflow.jpg)
+
 ## 角色
 
 Knowledge graph 由 LightRAG 提供，用於跨文件查詢、關聯摘要與圖譜匯出。它不是 citation locator 的唯一來源；citation-ready locator 仍以 document artifacts、segmentation 與 citation index 為準。

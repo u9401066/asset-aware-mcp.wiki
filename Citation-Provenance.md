@@ -1,5 +1,7 @@
 # Citation Provenance
 
+![Citation provenance model](assets/citation-provenance.jpg)
+
 ## 目標
 
 Citation-ready 在此專案中表示：每個引用都能追溯到具體文件、block/span、locator、hash 與周邊 context。不能只保存一段文字，因為文件轉換、OCR、DFM 編輯或 table persistence 都可能讓 locator 漂移。

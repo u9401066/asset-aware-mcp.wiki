@@ -2,28 +2,39 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
-- [Design And UX Notes](Design-And-UX)
-- [Architecture](Architecture)
-
-## API Surface
-
-- [MCP Tools](MCP-Tools)
-- [MCP Resources](MCP-Resources)
-- [Code Map](Code-Map)
+- [VS Code Extension And MCP Setup](VS-Code-Extension-And-MCP-Setup)
+- [Workflow Chapters](Workflow-Chapters)
 
 ## Workflows
 
 - [PDF Document Workflow](PDF-Document-Workflow)
+- [Document Sections And Navigation](Document-Sections-And-Navigation)
 - [DOCX DFM Workflow](DOCX-DFM-Workflow)
-- [Citation Provenance](Citation-Provenance)
 - [A2T Tables](A2T-Tables)
+
+## Evidence & Knowledge
+
+- [Citation Provenance](Citation-Provenance)
+- [LLM Wiki Knowledge Base](LLM-Wiki-Knowledge-Base)
 - [Knowledge Graph](Knowledge-Graph)
-- [Background Jobs](Background-Jobs)
-- [ETL Profiles](ETL-Profiles)
 
 ## Operations
 
-- [VS Code Extension And MCP Setup](VS-Code-Extension-And-MCP-Setup)
+- [Background Jobs](Background-Jobs)
+- [ETL Profiles](ETL-Profiles)
+- [Release And Testing](Release-And-Testing)
+
+## Developers
+
+- [Architecture](Architecture)
 - [Git Harness Hygiene](Git-Harness-Hygiene)
 - [Developer Guide](Developer-Guide)
-- [Release And Testing](Release-And-Testing)
+- [MCP Tool Consolidation Plan](MCP-Tool-Consolidation)
+- [Code Map](Code-Map)
+- [Docs IA And UX Spec](Design-And-UX)
+
+## Reference
+
+- [Tool Chooser](Tool-Chooser)
+- [MCP Tools](MCP-Tools)
+- [MCP Resources](MCP-Resources)
